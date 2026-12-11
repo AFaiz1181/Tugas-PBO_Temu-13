@@ -1,7 +1,6 @@
 CREATE DATABASE IF NOT EXISTS db_minimarket;
 USE db_minimarket;
 
--- Tabel Barang
 CREATE TABLE IF NOT EXISTS barang (
     id_barang VARCHAR(10) PRIMARY KEY,
     nama_barang VARCHAR(100),
@@ -9,7 +8,6 @@ CREATE TABLE IF NOT EXISTS barang (
     stok INT
 );
 
--- Tabel Transaksi
 CREATE TABLE IF NOT EXISTS transaksi (
     id_transaksi INT AUTO_INCREMENT PRIMARY KEY,
     kode_transaksi VARCHAR(10) UNIQUE,
@@ -21,7 +19,6 @@ CREATE TABLE IF NOT EXISTS transaksi (
     status_member VARCHAR(10)
 );
 
--- Tabel Detail Transaksi
 CREATE TABLE IF NOT EXISTS detail_transaksi (
     id_detail INT AUTO_INCREMENT PRIMARY KEY,
     id_transaksi INT,
