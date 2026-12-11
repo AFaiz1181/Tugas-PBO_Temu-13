@@ -29,7 +29,6 @@ CREATE TABLE IF NOT EXISTS detail_transaksi (
     FOREIGN KEY (id_barang) REFERENCES barang(id_barang)
 );
 
--- Data contoh sesuai output
 INSERT INTO barang (id_barang, nama_barang, harga, stok)
 VALUES ('BRG001', 'Aqua 600ml', 3000, 50)
 ON DUPLICATE KEY UPDATE nama_barang = VALUES(nama_barang);
